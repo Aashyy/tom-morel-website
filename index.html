@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BacAccueil - Tom Morel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
 <!-- Barre de Navigation (6 pages) -->
 <nav class="navbar">
   <div class="logo">BacAccueil - Tom Morel</div>
@@ -7,7 +17,7 @@
     <li><a href="#" class="nav-btn" onclick="changerPage('apres-bac')">Après le Bac</a></li>
     <li><a href="#" class="nav-btn" onclick="changerPage('metier-accueil')">Filière Accueil</a></li>
     <li><a href="#" class="nav-btn" onclick="changerPage('vie-au-lycee')">Vie au Lycée</a></li>
-      <li><a href="#" class="nav-btn" onclick="changerPage('credits-et-mentions')">Crédits et mentions</a></li>
+    <li><a href="#" class="nav-btn" onclick="changerPage('credits-et-mentions')">Crédits et mentions</a></li>
   </ul>
 </nav>
 
@@ -61,7 +71,7 @@
     <h2>Que fait-on en filière Accueil ?</h2>
     <p>Cette formation permet de maîtriser les compétences clés du relationnel et de l'organisation :</p>
     <ul class="skills-list">
-      <li><strong>Accueil physique & téléphonique :</strong> Apprendre à orienter, renseigner et prendre en charge un public.</li>
+      <li><strong>Accueil physique &amp; téléphonique :</strong> Apprendre à orienter, renseigner et prendre en charge un public.</li>
       <li><strong>Gestion administrative :</strong> Traitement des courriels, gestion des plannings et des réservations.</li>
       <li><strong>Gestion des situations complexes :</strong> Savoir gérer le stress et répondre aux demandes des clients mécontents.</li>
       <li><strong>Langues vivantes :</strong> Pratiquer l'accueil de clients ou visiteurs étrangers.</li>
@@ -81,63 +91,42 @@
         <h3>L'Association Sportive (AS)</h3>
         <p>Pour pratiquer des sports entre midi et deux ou le mercredi après-midi.</p>
       </div>
-    <div class="card">
-      <h3>Le Conseil de Vie Lycéenne (CVL)</h3>
-        <p>Un conseil d'élève répresantant les élèves du lycée, organisant des événements tels que le bal des terminales, des journées à thème et des ativités de fêtes tel que Pâques, Halloween, ect...</p>
+      <div class="card">
+        <h3>Le Conseil de Vie Lycéenne (CVL)</h3>
+        <p>Un conseil d'élèves représentant les élèves du lycée, organisant des événements tels que le bal des terminales, des journées à thème et des activités de fêtes tel que Pâques, Halloween, etc...</p>
       </div>
+    </div>
   </section>
 
-<!-- Page 6 : Crédits et mentions -->
-<section id="credits-et-mentions" class="page">
-  <h2>Crédits et mentions légales</h2>
-  <p>Informations légales et remerciements concernant la création de ce site.</p>
-  
-  <div class="grid">
-    <div class="card">
-      <h3>Établissement scolaire</h3>
-      <p><strong>Nom du lycée :</strong> Tom Morel</p>
-      <p><strong>Adresse :</strong> 1a Av. du Capitaine Anjot</p>
-      <p><strong>Directeur de la publication :</strong> Mr. Larrieu</p>
-      <p>Site réalisé dans un cadre pédagogique (Bac Pro Métiers de l'Accueil).</p>
+  <!-- Page 6 : Crédits et mentions -->
+  <section id="credits-et-mentions" class="page">
+    <h2>Crédits et mentions légales</h2>
+    <p>Informations légales et remerciements concernant la création de ce site.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Établissement scolaire</h3>
+        <p><strong>Nom du lycée :</strong> Tom Morel</p>
+        <p><strong>Adresse :</strong> 1a Av. du Capitaine Anjot</p>
+        <p><strong>Directeur de la publication :</strong> Mr. Larrieu</p>
+        <p>Site réalisé dans un cadre pédagogique (Bac Pro Métiers de l'Accueil).</p>
+      </div>
+      <div class="card">
+        <h3>Conception et développement</h3>
+        <p><strong>Développeuse :</strong> Chloé Gomes, élève à Tom Morel. Instagram : _kuroe.draws / Discord : anoproga</p>
+        <p><strong>Technologies :</strong> HTML5, CSS3 et JavaScript.</p>
+        <p><strong>Hébergement :</strong> GitHub Pages (github.io).</p>
+      </div>
+      <div class="card">
+        <h3>Crédits photos et contenus</h3>
+        <p><strong>Photographies :</strong> [Prénoms/Noms des élèves ou professeurs ayant pris les photos, ou source libre de droits type Unsplash].</p>
+        <p><strong>Textes et ressources :</strong> Équipe pédagogique et élèves de la filière Accueil.</p>
+        <p>Toute reproduction des images sans autorisation est interdite.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-      <h3>Conception et développement</h3>
-      <p><strong>Développeur :</strong> Chloé Gomes, élève à Tom Morel. Instagram : _kuroe.draws / Discord : anoproga</p>
-      <p><strong>Technologies :</strong> HTML5, CSS3 et JavaScript.</p>
-      <p><strong>Hébergement :</strong> CodePen (codepen.io).</p>
-    </div>
-
-    <div class="card">
-      <h3>Crédits photos et contenus</h3>
-      <p><strong>Photographies :</strong> [Prénoms/Noms des élèves ou professeurs ayant pris les photos, ou source libre de droits type Unsplash].</p>
-      <p><strong>Textes et ressources :</strong> Équipe pédagogique et élèves de la filière Accueil.</p>
-      <p>Toute reproduction des images sans autorisation est interdite.</p>
-    </div>
-  </div>
-</section>
-  
 </main>
 
-<!-- SCRIPT INTÉGRÉ POUR ÉVITER LES ERREURS DE CASE JS -->
-<script>
-function changerPage(pageId) {
-  // 1. Cache toutes les pages
-  const pages = document.querySelectorAll('.page');
-  pages.forEach(page => page.classList.remove('active'));
-
-  // 2. Désactive le style "actif" sur tous les boutons du menu
-  const boutons = document.querySelectorAll('.nav-btn');
-  boutons.forEach(bouton => bouton.classList.remove('active'));
-
-  // 3. Affiche la page cliquée
-  document.getElementById(pageId).classList.add('active');
-
-  // 4. Met en valeur le bouton cliqué dans le menu
-  boutons.forEach(bouton => {
-    if (bouton.getAttribute('onclick').includes(pageId)) {
-      bouton.classList.add('active');
-    }
-  });
-}
-</script>
+<script src="script.js"></script>
+</body>
+</html>
