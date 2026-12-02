@@ -1,0 +1,143 @@
+<!-- Barre de Navigation (6 pages) -->
+<nav class="navbar">
+  <div class="logo">BacAccueil - Tom Morel</div>
+  <ul class="nav-links">
+    <li><a href="#" class="nav-btn active" onclick="changerPage('accueil')">Accueil</a></li>
+    <li><a href="#" class="nav-btn" onclick="changerPage('projets')">Nos Projets</a></li>
+    <li><a href="#" class="nav-btn" onclick="changerPage('apres-bac')">Après le Bac</a></li>
+    <li><a href="#" class="nav-btn" onclick="changerPage('metier-accueil')">Filière Accueil</a></li>
+    <li><a href="#" class="nav-btn" onclick="changerPage('vie-au-lycee')">Vie au Lycée</a></li>
+      <li><a href="#" class="nav-btn" onclick="changerPage('credits-et-mentions')">Crédits et mentions</a></li>
+  </ul>
+</nav>
+
+<!-- Conteneur des 6 Pages -->
+<main class="content">
+
+  <!-- Page 1 : Accueil -->
+  <section id="accueil" class="page active">
+    <div class="hero">
+      <h1>Bienvenue sur le site du Bac Pro Accueil de Tom Morel !</h1>
+      <p>Découvrez la filière Accueil, nos réalisations au lycée et les débouchés professionnels.</p>
+      <button class="btn" onclick="changerPage('metier-accueil')">Découvrir la filière</button>
+    </div>
+  </section>
+
+  <!-- Page 2 : Nos Projets -->
+  <section id="projets" class="page">
+    <h2>Nos Projets Réalisés</h2>
+    <p>Voici les actions et projets menés par les élèves pour les années 2025-2026 en accueil :</p>
+    <div class="grid">
+      <div class="card">
+        <h3>La Nuit de l'Orientation</h3>
+        <p>Accueil des collégiens, élèves et familles pendant la nuit de l'orientation. Participation aux conférences et assistance aux stands.</p>
+      </div>
+      <div class="card">
+        <h3>Journée Portes Ouvertes</h3>
+        <p>Création des badges, guidage des visiteurs et animation des stands d'information.</p>
+      </div>
+      <div class="card">
+        <h3>Projet Événementiel</h3>
+        <p>Simulation de la gestion d'un congrès ou d'un salon professionnel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 3 : Que faire après le bac -->
+  <section id="apres-bac" class="page">
+    <h2>Que faire après le Bac ?</h2>
+    <p>Plusieurs parcours d'études supérieures ou insertions professionnelles sont possibles :</p>
+    <ul class="skills-list">
+      <li><strong>BTS Tourisme</strong> - Pour travailler dans les agences de voyage ou offices de tourisme.</li>
+      <li><strong>BTS SAM (Support à l'Action Managériale)</strong> - Pour devenir assistant de direction.</li>
+      <li><strong>But TC (Techniques de Commercialisation)</strong> - Pour s'orienter vers le commerce et la communication.</li>
+      <li><strong>Vie Active</strong> - Insertion directe comme chargé d'accueil, secrétaire ou agent d'escale.</li>
+      <li><strong>Autres possibilités</strong> - Sur le site : <a href="https://www.onisep.fr/">Onisep - L'information pour tous</a></li>
+    </ul>
+  </section>
+
+  <!-- Page 4 : Que fait-on en accueil -->
+  <section id="metier-accueil" class="page">
+    <h2>Que fait-on en filière Accueil ?</h2>
+    <p>Cette formation permet de maîtriser les compétences clés du relationnel et de l'organisation :</p>
+    <ul class="skills-list">
+      <li><strong>Accueil physique & téléphonique :</strong> Apprendre à orienter, renseigner et prendre en charge un public.</li>
+      <li><strong>Gestion administrative :</strong> Traitement des courriels, gestion des plannings et des réservations.</li>
+      <li><strong>Gestion des situations complexes :</strong> Savoir gérer le stress et répondre aux demandes des clients mécontents.</li>
+      <li><strong>Langues vivantes :</strong> Pratiquer l'accueil de clients ou visiteurs étrangers.</li>
+    </ul>
+  </section>
+
+  <!-- Page 5 : A Propos de nous -->
+  <section id="vie-au-lycee" class="page">
+    <h2>La Vie au Lycée</h2>
+    <p>En dehors des cours, découvrez l'ambiance et les activités de notre établissement :</p>
+    <div class="grid">
+      <div class="card">
+        <h3>La Maison des Lycéens (MDL)</h3>
+        <p>Un espace géré par les élèves pour organiser des projets culturels et des animations.</p>
+      </div>
+      <div class="card">
+        <h3>L'Association Sportive (AS)</h3>
+        <p>Pour pratiquer des sports entre midi et deux ou le mercredi après-midi.</p>
+      </div>
+    <div class="card">
+      <h3>Le Conseil de Vie Lycéenne (CVL)</h3>
+        <p>Un conseil d'élève répresantant les élèves du lycée, organisant des événements tels que le bal des terminales, des journées à thème et des ativités de fêtes tel que Pâques, Halloween, ect...</p>
+      </div>
+  </section>
+
+<!-- Page 6 : Crédits et mentions -->
+<section id="credits-et-mentions" class="page">
+  <h2>Crédits et mentions légales</h2>
+  <p>Informations légales et remerciements concernant la création de ce site.</p>
+  
+  <div class="grid">
+    <div class="card">
+      <h3>Établissement scolaire</h3>
+      <p><strong>Nom du lycée :</strong> Tom Morel</p>
+      <p><strong>Adresse :</strong> 1a Av. du Capitaine Anjot</p>
+      <p><strong>Directeur de la publication :</strong> Mr. Larrieu</p>
+      <p>Site réalisé dans un cadre pédagogique (Bac Pro Métiers de l'Accueil).</p>
+    </div>
+
+    <div class="card">
+      <h3>Conception et développement</h3>
+      <p><strong>Développeur :</strong> Chloé Gomes, élève à Tom Morel. Instagram : _kuroe.draws / Discord : anoproga</p>
+      <p><strong>Technologies :</strong> HTML5, CSS3 et JavaScript.</p>
+      <p><strong>Hébergement :</strong> CodePen (codepen.io).</p>
+    </div>
+
+    <div class="card">
+      <h3>Crédits photos et contenus</h3>
+      <p><strong>Photographies :</strong> [Prénoms/Noms des élèves ou professeurs ayant pris les photos, ou source libre de droits type Unsplash].</p>
+      <p><strong>Textes et ressources :</strong> Équipe pédagogique et élèves de la filière Accueil.</p>
+      <p>Toute reproduction des images sans autorisation est interdite.</p>
+    </div>
+  </div>
+</section>
+  
+</main>
+
+<!-- SCRIPT INTÉGRÉ POUR ÉVITER LES ERREURS DE CASE JS -->
+<script>
+function changerPage(pageId) {
+  // 1. Cache toutes les pages
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(page => page.classList.remove('active'));
+
+  // 2. Désactive le style "actif" sur tous les boutons du menu
+  const boutons = document.querySelectorAll('.nav-btn');
+  boutons.forEach(bouton => bouton.classList.remove('active'));
+
+  // 3. Affiche la page cliquée
+  document.getElementById(pageId).classList.add('active');
+
+  // 4. Met en valeur le bouton cliqué dans le menu
+  boutons.forEach(bouton => {
+    if (bouton.getAttribute('onclick').includes(pageId)) {
+      bouton.classList.add('active');
+    }
+  });
+}
+</script>
