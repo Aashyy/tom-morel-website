@@ -177,6 +177,7 @@ body {
   border: none;
   cursor: pointer;
   padding: 8px;
+  color: #00adb5;
 }
 
 .menu-toggle span {
@@ -198,8 +199,23 @@ body {
 }
 
 @media (max-width: 700px) {
+  .navbar {
+    padding: 10px 16px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .content {
+    margin-top: 70px;
+  }
+
   .menu-toggle {
     display: flex;
+    color: #00adb5;
   }
 
   .nav-links {
