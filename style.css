@@ -238,3 +238,36 @@ body {
     padding: 12px;
   }
 }
+
+/* ===== MINI-JEUX ===== */
+.game-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.game-tab { background: #f1f5f9; border: 2px solid transparent; border-radius: 6px; padding: 10px 16px; cursor: pointer; font-weight: 600; color: #1a1a2e; transition: all 0.2s ease; }
+.game-tab:hover { border-color: #00adb5; }
+.game-tab.active { background: #00adb5; color: white; }
+.game-panel { display: none; background: #f8fafc; border-radius: 8px; padding: 20px; }
+.game-panel.active { display: block; }
+.game-question { font-size: 1.15rem; font-weight: bold; color: #1a1a2e; margin-bottom: 15px; }
+.game-info { color: #555; margin-bottom: 12px; }
+.game-choices { display: flex; flex-wrap: wrap; gap: 10px; }
+.game-choice { background: white; border: 2px solid #cbd5e1; border-radius: 6px; padding: 10px 18px; cursor: pointer; font-size: 1rem; color: #1a1a2e; transition: all 0.2s ease; }
+.game-choice:hover:not(:disabled) { border-color: #00adb5; }
+.game-choice.bon { background: #10b981; border-color: #10b981; color: white; }
+.game-choice.mauvais { background: #ef4444; border-color: #ef4444; color: white; }
+.game-choice:disabled { cursor: default; opacity: 0.9; }
+.game-score { display: flex; align-items: center; gap: 15px; font-size: 1.1rem; }
+.game-replay { background: #00adb5; color: white; border: none; border-radius: 6px; padding: 10px 22px; font-weight: bold; cursor: pointer; }
+.game-replay:hover { background: #008f96; }
+.memory-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.memory-card { min-height: 70px; background: #1a1a2e; color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 0.95rem; cursor: pointer; padding: 10px; }
+.memory-card.visible { background: #00adb5; }
+.memory-card.trouvee { background: #10b981; }
+.pendu-word { font-size: 1.6rem; letter-spacing: 6px; font-weight: bold; color: #1a1a2e; margin-bottom: 15px; word-break: break-all; }
+.pendu-clavier { display: flex; flex-wrap: wrap; gap: 6px; }
+.pendu-lettre { width: 38px; height: 38px; background: white; border: 2px solid #cbd5e1; border-radius: 6px; cursor: pointer; font-weight: bold; color: #1a1a2e; }
+.pendu-lettre:hover:not(:disabled) { border-color: #00adb5; }
+.pendu-lettre:disabled { opacity: 0.4; cursor: default; }
+@media (max-width: 700px) {
+  .game-tabs .game-tab { flex: 1 1 45%; font-size: 0.9rem; padding: 8px 10px; }
+  .memory-grid { grid-template-columns: repeat(2, 1fr); }
+  .pendu-lettre { width: 32px; height: 32px; }
+}
