@@ -1,4 +1,4 @@
-/* ===== MINI-JEUX "QUIZ ET JEUX" ===== */
+/* ===== MINI-JEUX ===== */
 
 const GAMES = document.querySelectorAll('.game-tab');
 GAMES.forEach(tab => tab.addEventListener('click', () => {
@@ -18,49 +18,7 @@ function scoreHTML(msg) {
   return '<div class="game-score">' + msg + ' <button class="game-replay">Rejouer</button></div>';
 }
 
-/* ---------- 1. QUIZ ECLAIR ---------- */
-const QUIZ_Q = [
-  { q: "Que signifie le sigle BTS SAM ?", c: ["Support à l'Action Managériale", "Secrétariat Avancé de Management", "Systèmes Administratifs Modernes"], a: 0 },
-  { q: "Avec un BTS Tourisme, où peut-on travailler ?", c: ["À l'hôpital", "Dans les agences et offices de tourisme", "Dans une usine"], a: 1 },
-  { q: "Que signifie la MDL ?", c: ["La Maison Des Livres", "La Maison Des Lycéens", "Le Musée Du Lycée"], a: 1 },
-  { q: "Qui gère la Maison des Lycéens ?", c: ["Les professeurs", "La direction", "Les élèves"], a: 2 },
-  { q: "Quel organisme aide à s'orienter après le Bac ?", c: ["L'Onisep", "La Poste", "Pôle Emploi"], a: 0 },
-  { q: "Que signifie le CVL ?", c: ["Le Club des Volleyeurs du Lycée", "Le Conseil de Vie Lycéenne", "Le Centre de Vacances du Lycée"], a: 1 },
-  { q: "Quand peut-on faire du sport avec l'Association Sportive ?", c: ["Le dimanche", "Entre midi et deux ou le mercredi après-midi", "Le samedi soir"], a: 1 },
-  { q: "Quel métier peut-on viser en insertion directe après le Bac ?", c: ["Pilote de ligne", "Agent d'escale", "Astronaute"], a: 1 }
-];
-
-function lancerQuizEclair() {
-  const panel = resetPanel('quiz', '<div class="game-question"></div><div class="game-choices"></div>');
-  const qEl = panel.querySelector('.game-question');
-  const cEl = panel.querySelector('.game-choices');
-  let i = 0, score = 0;
-  function afficher() {
-    if (i >= QUIZ_Q.length) {
-      qEl.innerHTML = '🎉 Fini ! Ton score : <strong>' + score + ' / ' + QUIZ_Q.length + '</strong>';
-      cEl.innerHTML = scoreHTML('');
-      cEl.querySelector('.game-replay').onclick = lancerQuizEclair;
-      return;
-    }
-    qEl.textContent = 'Question ' + (i + 1) + '/' + QUIZ_Q.length + ' — ' + QUIZ_Q[i].q;
-    cEl.innerHTML = '';
-    QUIZ_Q[i].c.forEach((choix, k) => {
-      const b = document.createElement('button');
-      b.className = 'game-choice';
-      b.textContent = choix;
-      b.onclick = () => {
-        if (k === QUIZ_Q[i].a) { score++; b.classList.add('bon'); }
-        else { b.classList.add('mauvais'); cEl.children[QUIZ_Q[i].a].classList.add('bon'); }
-        Array.from(cEl.children).forEach(x => x.disabled = true);
-        setTimeout(() => { i++; afficher(); }, 900);
-      };
-      cEl.appendChild(b);
-    });
-  }
-  afficher();
-}
-
-/* ---------- 2. VRAI OU FAUX ---------- */
+/* ---------- 1. VRAI OU FAUX ---------- */
 const VF_Q = [
   { s: "Le Bac Pro Accueil apprend à gérer les clients mécontents.", v: true },
   { s: "La MDL est gérée par les professeurs.", v: false },
@@ -103,7 +61,7 @@ function lancerVF() {
   afficher();
 }
 
-/* ---------- 3. MEMORY ---------- */
+/* ---------- 2. MEMORY ---------- */
 const MEMORY_PAIRS = [
   ["BTS Tourisme", "Agences de voyage"],
   ["BTS SAM", "Assistant de direction"],
@@ -164,7 +122,7 @@ function lancerMemory() {
   });
 }
 
-/* ---------- 4. LE PENDU ---------- */
+/* ---------- 3. LE PENDU ---------- */
 const PENDU_MOTS = ["ACCUEIL", "PLANNING", "RESERVATION", "CONGRES", "ORIENTATION", "VISITEURS", "FILIERE", "BADGES", "TELEPHONE", "LYCEE"];
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split('');
 
@@ -212,7 +170,7 @@ function lancerPendu() {
   afficher();
 }
 
-/* ---------- 5. QUI SUIS-JE ? ---------- */
+/* ---------- 4. QUI SUIS-JE ? ---------- */
 const RIDDLES = [
   { c: ["On me crée pour la Journée Portes Ouvertes.", "On me porte autour du cou.", "Je donne ton nom aux visiteurs."], rep: "Les badges", faux: ["Les plannings", "Les conférences", "Les courriels"] },
   { c: ["Je me déroule le soir.", "Collégiens, élèves et familles viennent me voir.", "Je parle d'orientation."], rep: "La Nuit de l'Orientation", faux: ["La Journée Portes Ouvertes", "Le bal des terminales", "Le congrès"] },
@@ -269,7 +227,6 @@ function lancerQuiSuisJe() {
 }
 
 /* ---------- LANCEMENT ---------- */
-lancerQuizEclair();
 lancerVF();
 lancerMemory();
 lancerPendu();
